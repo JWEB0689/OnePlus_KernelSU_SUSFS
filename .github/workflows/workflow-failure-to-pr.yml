@@ -11,7 +11,7 @@ on:
       - "Build and Release OnePlus Kernels"
       - "🧹 Cleanup CCache"
       - "PR-Agent + Sign-off"
-      - "\\ud83e\\uddf9 Cleanup CCache"
+      - "🧹 Cleanup CCache"
     types: [completed]
 
 permissions:
